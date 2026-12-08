@@ -1,0 +1,134 @@
+{
+  "nboot": 1000,
+  "H1": {
+    "U50": 39.608598242396155,
+    "ci": [
+      34.35871175644582,
+      55.63167323885443
+    ],
+    "pass_": true
+  },
+  "H2_D_F": {
+    "storms": [
+      "Klaus"
+    ],
+    "note": "fewer than 2 eligible storms"
+  },
+  "H2_D_H": {
+    "storms": [
+      "Klaus",
+      "Friederike"
+    ],
+    "U50": [
+      47.47,
+      40.44
+    ],
+    "sd": 4.968029127123812,
+    "all_in_36_48": true,
+    "pass_": false
+  },
+  "H2_supported": false,
+  "H3_D_F": {
+    "term": "S_spruce",
+    "storms": [
+      "Gudrun",
+      "Kyrill",
+      "Vaia"
+    ],
+    "n": 417,
+    "estimate": -7.926098923104061,
+    "ci": [
+      -44.93634022898349,
+      35.744316047435994
+    ],
+    "coef": 1.2410833629569569,
+    "verdict": "inconclusive"
+  },
+  "H4_D_F": {
+    "term": "lnH",
+    "storms": [
+      "Gudrun",
+      "Klaus",
+      "Kyrill",
+      "Vaia"
+    ],
+    "n": 461,
+    "estimate": 0.2433920275927638,
+    "ci": [
+      -0.17610173985517044,
+      0.35659365660386333
+    ],
+    "coef": -2.169154576290832,
+    "verdict": "inconclusive"
+  },
+  "H3_D_H": {
+    "term": "S_spruce",
+    "storms": [
+      "Friederike",
+      "Gudrun",
+      "Kyrill",
+      "Tatra",
+      "Vaia",
+      "Xavier"
+    ],
+    "n": 826,
+    "estimate": -6.436998807960397,
+    "ci": [
+      -55.48492670111635,
+      33.898601124592844
+    ],
+    "coef": 0.9013244804010494,
+    "verdict": "inconclusive"
+  },
+  "H4_D_H": {
+    "term": "lnH",
+    "storms": [
+      "Darwin",
+      "Friederike",
+      "Gudrun",
+      "Klaus",
+      "Kyrill",
+      "Tatra",
+      "Vaia",
+      "Xavier",
+      "Xynthia"
+    ],
+    "n": 994,
+    "estimate": -0.11166702347550861,
+    "ci": [
+      -0.8978735350541635,
+      0.7401524946922938
+    ],
+    "coef": -1.1145184185536292,
+    "verdict": "inconclusive"
+  },
+  "K1_placebo_dev_ratio": {
+    "Gudrun_D_F": 0.06558422149574568,
+    "Gudrun_D_H": 0.06615875567181935,
+    "Tatra_D_F": 0.9264128327506134,
+    "Tatra_D_H": 29.785923751185578,
+    "Kyrill_D_F": 0.18462429247420592,
+    "Kyrill_D_H": 0.3579938086422422,
+    "Klaus_D_F": 0.9955830386881072,
+    "Klaus_D_H": 1.3598965150528644,
+    "Xynthia_D_F": 0.2928639812882586,
+    "Xynthia_D_H": 0.12998999521493235,
+    "Darwin_D_F": NaN,
+    "Darwin_D_H": 0.4597181660786001,
+    "Xavier_D_F": 4.175361909036136,
+    "Xavier_D_H": 19.248939844918645,
+    "Friederike_D_F": 0.4717498753227848,
+    "Friederike_D_H": 0.010552361010163618,
+    "Vaia_D_F": 0.19578498217361906,
+    "Vaia_D_H": 4.61018945368671e-06
+  },
+  "K1_fail": false,
+  "K4_r": {
+    "Gudrun": 0.40893466799911976,
+    "Tatra": 0.42423505344166884,
+    "Kyrill": 0.9001612112125004,
+    "Klaus": 0.8809584413493349,
+    "Xavier": null,
+    "Vaia": 0.7903734648360285
+  }
+}

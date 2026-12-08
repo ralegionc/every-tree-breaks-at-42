@@ -1,0 +1,21 @@
+{
+ "n": 200,
+ "storms": [
+  "Friederike",
+  "Gudrun",
+  "Klaus"
+ ],
+ "rows": 158,
+ "kappa": {
+  "Friederike": 70.74531501049928,
+  "Gudrun": 63.81238032340714,
+  "Klaus": 13.89049067185846
+ },
+ "fit_failures": 0,
+ "U50_median": 42.039433975463226,
+ "U50_within_2": 0.985,
+ "spruce_effect_median": -5.916096036755119,
+ "spruce_sign_correct": 0.995,
+ "share_rows_above_36": 0.0379746835443038,
+ "K3_pass": true
+}

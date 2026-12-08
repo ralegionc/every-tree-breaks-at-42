@@ -1,0 +1,19 @@
+{
+ "n": 200,
+ "kappa": {
+  "Gudrun": 500.0,
+  "Kyrill": 53.87717053847375,
+  "Klaus": 6.0426326729702815,
+  "Vaia": 108.3332324026708
+ },
+ "U50_median": 42.169215286599126,
+ "U50_within_2": 0.585,
+ "elasticity_sign_correct": 1.0,
+ "K3_pass": false,
+ "storms": [
+  "Gudrun",
+  "Kyrill",
+  "Klaus",
+  "Vaia"
+ ]
+}

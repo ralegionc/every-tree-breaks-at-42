@@ -1,0 +1,83 @@
+{
+ "Gudrun": {
+  "validated": false,
+  "pass_": false,
+  "note": "above 52 N, excluded from P1 by design"
+ },
+ "Tatra": {
+  "n": 309110,
+  "spearman": 0.6691821961936825,
+  "median_abs_diff": 2.0,
+  "median_glclu": 23.0,
+  "median_gedi": 22.0,
+  "median_diff_gedi_minus_glclu": 0.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Kyrill": {
+  "n": 776045,
+  "spearman": 0.6796615525437215,
+  "median_abs_diff": 2.0,
+  "median_glclu": 23.0,
+  "median_gedi": 24.0,
+  "median_diff_gedi_minus_glclu": 1.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Klaus": {
+  "n": 437649,
+  "spearman": 0.6349745634000583,
+  "median_abs_diff": 2.0,
+  "median_glclu": 15.0,
+  "median_gedi": 15.0,
+  "median_diff_gedi_minus_glclu": 0.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Xynthia": {
+  "n": 998446,
+  "spearman": 0.6925184003190659,
+  "median_abs_diff": 2.0,
+  "median_glclu": 23.0,
+  "median_gedi": 24.0,
+  "median_diff_gedi_minus_glclu": 0.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Darwin": {
+  "n": 22769,
+  "spearman": 0.6208148583798893,
+  "median_abs_diff": 2.0,
+  "median_glclu": 11.0,
+  "median_gedi": 11.0,
+  "median_diff_gedi_minus_glclu": 0.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Xavier": {
+  "n": 0,
+  "validated": false,
+  "pass_": false,
+  "note": "too few pixels below 52 N to validate"
+ },
+ "Friederike": {
+  "n": 1553049,
+  "spearman": 0.6703642682640161,
+  "median_abs_diff": 1.0,
+  "median_glclu": 23.0,
+  "median_gedi": 24.0,
+  "median_diff_gedi_minus_glclu": 1.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Vaia": {
+  "n": 1363331,
+  "spearman": 0.8801657966691352,
+  "median_abs_diff": 2.0,
+  "median_glclu": 23.0,
+  "median_gedi": 22.0,
+  "median_diff_gedi_minus_glclu": 0.0,
+  "validated": true,
+  "pass_": true
+ }
+}

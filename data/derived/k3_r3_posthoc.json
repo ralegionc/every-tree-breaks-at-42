@@ -1,0 +1,18 @@
+{
+ "H_planted_2": {
+  "median_OR": 2.002569211378032,
+  "within_20pct": 1.0,
+  "pass_": true
+ },
+ "H_planted_1": {
+  "median_OR": 0.9993862395050801,
+  "ci_covers_1": 0.96,
+  "pass_": true
+ },
+ "SB_planted_1": {
+  "median_OR": NaN,
+  "ci_covers_1": 0.58,
+  "pass_": false
+ },
+ "K3_pass": false
+}

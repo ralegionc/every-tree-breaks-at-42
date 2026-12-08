@@ -1,0 +1,314 @@
+{
+ "nboot": 1000,
+ "counts_D_H": [
+  {
+   "storm": "Darwin",
+   "n": 1,
+   "ymax": 0.0,
+   "gmax": 34.468,
+   "gmin": 34.468
+  },
+  {
+   "storm": "Friederike",
+   "n": 117,
+   "ymax": 0.129,
+   "gmax": 37.1,
+   "gmin": 17.2
+  },
+  {
+   "storm": "Gudrun",
+   "n": 28,
+   "ymax": 0.143,
+   "gmax": 34.0,
+   "gmin": 17.5
+  },
+  {
+   "storm": "Klaus",
+   "n": 13,
+   "ymax": 0.334,
+   "gmax": 41.8,
+   "gmin": 28.6
+  },
+  {
+   "storm": "Kyrill",
+   "n": 40,
+   "ymax": 0.049,
+   "gmax": 40.3,
+   "gmin": 22.07
+  },
+  {
+   "storm": "Tatra",
+   "n": 1,
+   "ymax": 0.133,
+   "gmax": 25.002,
+   "gmin": 25.002
+  },
+  {
+   "storm": "Vaia",
+   "n": 4,
+   "ymax": 0.042,
+   "gmax": 18.983,
+   "gmin": 13.89
+  },
+  {
+   "storm": "Xavier",
+   "n": 28,
+   "ymax": 0.004,
+   "gmax": 29.4,
+   "gmin": 18.3
+  },
+  {
+   "storm": "Xynthia",
+   "n": 29,
+   "ymax": 0.012,
+   "gmax": 31.9,
+   "gmin": 21.4
+  }
+ ],
+ "counts_D_F": [
+  {
+   "storm": "Friederike",
+   "n": 19,
+   "ymax": 0.013,
+   "gmax": 32.7,
+   "gmin": 25.3
+  },
+  {
+   "storm": "Gudrun",
+   "n": 28,
+   "ymax": 0.017,
+   "gmax": 34.0,
+   "gmin": 17.5
+  },
+  {
+   "storm": "Klaus",
+   "n": 10,
+   "ymax": 0.724,
+   "gmax": 41.8,
+   "gmin": 30.1
+  },
+  {
+   "storm": "Kyrill",
+   "n": 28,
+   "ymax": 0.042,
+   "gmax": 40.3,
+   "gmin": 25.671
+  },
+  {
+   "storm": "Tatra",
+   "n": 1,
+   "ymax": 0.304,
+   "gmax": 25.002,
+   "gmin": 25.002
+  },
+  {
+   "storm": "Vaia",
+   "n": 4,
+   "ymax": 0.006,
+   "gmax": 18.983,
+   "gmin": 13.89
+  },
+  {
+   "storm": "Xynthia",
+   "n": 7,
+   "ymax": 0.001,
+   "gmax": 30.6,
+   "gmin": 21.4
+  }
+ ],
+ "R1": {
+  "n": 10,
+  "U50": NaN,
+  "ci": [
+   39.764801029305715,
+   476.9121894243699
+  ],
+  "scale": null,
+  "pass_": false
+ },
+ "R2_D_H": {
+  "storms": [
+   "Friederike",
+   "Gudrun",
+   "Klaus"
+  ],
+  "n": 158,
+  "U50": {
+   "Friederike": 95.23610018208655,
+   "Gudrun": 96.71333125956447,
+   "Klaus": 78.72195303962108
+  },
+  "U50_ci": {
+   "Friederike": [
+    55.69392346088121,
+    508.9969262889304
+   ],
+   "Gudrun": [
+    55.25562129022946,
+    523.8585847735121
+   ],
+   "Klaus": [
+    52.581869570359316,
+    326.45648924382147
+   ]
+  },
+  "sd": 9.988234393127412,
+  "sd_ci": [
+   1.0901187147125018,
+   206.48001582939577
+  ],
+  "all_in_36_48": false,
+  "shift_F": 3.208724239659984,
+  "shift_p": 0.04312429087609171,
+  "pass_": false
+ },
+ "R5_D_H": {
+  "scale": 17.48586488295711,
+  "ci": [
+   6.985640909600618,
+   128.47716791812263
+  ],
+  "pass_": false
+ },
+ "R2_D_F": {
+  "storms": [
+   "Klaus"
+  ],
+  "note": "fewer than 2 eligible storms"
+ },
+ "R2_supported": false,
+ "R3_D_H": {
+  "dU50": -147.53821853406114,
+  "ci": [
+   -1474.3278072525734,
+   -23.736233313008693
+  ],
+  "n": 158,
+  "storms": [
+   "Friederike",
+   "Gudrun",
+   "Klaus"
+  ],
+  "verdict": "forestry",
+  "logit_coef": 6.719737972535554,
+  "logit_coef_ci": [
+   2.16484768855236,
+   9.41301652101078
+  ]
+ },
+ "R4_D_H": {
+  "elasticity": -0.21767707939695505,
+  "ci": [
+   -4.101492008746565,
+   0.2884003980034052
+  ],
+  "n": 158,
+  "note": "exploratory, K5 failed in round 1"
+ },
+ "spearman_within_storm": [
+  {
+   "outcome": "D_H",
+   "storm": "Friederike",
+   "n": 117,
+   "rho": 0.089,
+   "p": 0.3412
+  },
+  {
+   "outcome": "D_H",
+   "storm": "Gudrun",
+   "n": 28,
+   "rho": 0.149,
+   "p": 0.4481
+  },
+  {
+   "outcome": "D_H",
+   "storm": "Klaus",
+   "n": 13,
+   "rho": 0.382,
+   "p": 0.1975
+  },
+  {
+   "outcome": "D_H",
+   "storm": "Kyrill",
+   "n": 40,
+   "rho": 0.413,
+   "p": 0.0082
+  },
+  {
+   "outcome": "D_H",
+   "storm": "Xavier",
+   "n": 28,
+   "rho": -0.167,
+   "p": 0.396
+  },
+  {
+   "outcome": "D_H",
+   "storm": "Xynthia",
+   "n": 29,
+   "rho": 0.05,
+   "p": 0.7968
+  },
+  {
+   "outcome": "D_F",
+   "storm": "Friederike",
+   "n": 19,
+   "rho": -0.238,
+   "p": 0.3267
+  },
+  {
+   "outcome": "D_F",
+   "storm": "Gudrun",
+   "n": 28,
+   "rho": -0.281,
+   "p": 0.147
+  },
+  {
+   "outcome": "D_F",
+   "storm": "Klaus",
+   "n": 10,
+   "rho": -0.128,
+   "p": 0.7253
+  },
+  {
+   "outcome": "D_F",
+   "storm": "Kyrill",
+   "n": 28,
+   "rho": 0.107,
+   "p": 0.5874
+  }
+ ],
+ "K1": {
+  "D_H": {
+   "real": 0.08813003751829362,
+   "placebo": 0.003005125473927839,
+   "ratio": 0.03409876539884655,
+   "n": 118
+  }
+ },
+ "K1_fail": false,
+ "K2": {
+  "n_pairs": 430,
+  "r": 0.7535560403449272,
+  "median_abs_diff": 1.850831000000003,
+  "pass_": true
+ },
+ "K4": {
+  "U50_by_radius": {
+   "3": 58.97086849391261,
+   "5": 65.45444057447828,
+   "10": 59.070599239606956
+  },
+  "spread": 6.483572080565672,
+  "pass_": false
+ },
+ "K5": {
+  "n": 27,
+  "median_abs_rel": 0.020018275862069116,
+  "median_rel_by_network": {
+   "dwd": -0.008,
+   "meteofrance": 0.002,
+   "smhi": 0.045
+  },
+  "pass_": true
+ }
+}

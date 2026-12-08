@@ -1,0 +1,614 @@
+{
+ "nboot": 1000,
+ "damage_year": {
+  "Gudrun": [
+   2005,
+   {
+    "2005": 0.03854897118359805,
+    "2006": 0.011285617022868816
+   }
+  ],
+  "Tatra": [
+   2005,
+   {
+    "2004": 0.0011869145218020378,
+    "2005": 0.031540506825936704
+   }
+  ],
+  "Kyrill": [
+   2007,
+   {
+    "2007": 0.03877309517615919,
+    "2008": 0.008731641511039124
+   }
+  ],
+  "Klaus": [
+   2009,
+   {
+    "2009": 0.20297212735250236,
+    "2010": 0.046857018733015836
+   }
+  ],
+  "Xynthia": [
+   2010,
+   {
+    "2010": 0.0025540238400430645,
+    "2011": 0.0019200292873775046
+   }
+  ],
+  "Darwin": [
+   2014,
+   {
+    "2014": 0.006821277901104665,
+    "2015": 0.001081849448969178
+   }
+  ],
+  "Xavier": [
+   2018,
+   {
+    "2017": 0.0021479861806303017,
+    "2018": 0.006462578016977977
+   }
+  ],
+  "Friederike": [
+   2019,
+   {
+    "2018": 0.015277612502313083,
+    "2019": 0.015489331708464516
+   }
+  ],
+  "Vaia": [
+   2019,
+   {
+    "2018": 0.007459861304376047,
+    "2019": 0.02617636429064768
+   }
+  ]
+ },
+ "K4_spike": {
+  "Gudrun": {
+   "D": 2005,
+   "rate_D": 0.03854897118359805,
+   "base": 0.012647609304191598,
+   "ratio": 3.0479255214518974,
+   "visible": true
+  },
+  "Tatra": {
+   "D": 2005,
+   "rate_D": 0.031540506825936704,
+   "base": 0.004316285095580159,
+   "ratio": 7.307327048028855,
+   "visible": true
+  },
+  "Kyrill": {
+   "D": 2007,
+   "rate_D": 0.03877309517615919,
+   "base": 0.005670406856640498,
+   "ratio": 6.837797737697218,
+   "visible": true
+  },
+  "Klaus": {
+   "D": 2009,
+   "rate_D": 0.20297212735250236,
+   "base": 0.02879980972970082,
+   "ratio": 7.047689872172322,
+   "visible": true
+  },
+  "Xynthia": {
+   "D": 2010,
+   "rate_D": 0.0025540238400430645,
+   "base": 0.002164069055602477,
+   "ratio": 1.1801951667998063,
+   "visible": false
+  },
+  "Darwin": {
+   "D": 2014,
+   "rate_D": 0.006821277901104665,
+   "base": 0.008015160300098032,
+   "ratio": 0.8510469717020176,
+   "visible": false
+  },
+  "Xavier": {
+   "D": 2018,
+   "rate_D": 0.006462578016977977,
+   "base": 0.0035853626651477684,
+   "ratio": 1.8024893492083112,
+   "visible": false
+  },
+  "Friederike": {
+   "D": 2019,
+   "rate_D": 0.015489331708464516,
+   "base": 0.002450585884658674,
+   "ratio": 6.320664705298392,
+   "visible": true
+  },
+  "Vaia": {
+   "D": 2019,
+   "rate_D": 0.02617636429064768,
+   "base": 0.005993353571251255,
+   "ratio": 4.36756550059214,
+   "visible": true
+  }
+ },
+ "height_storms": [
+  "Tatra",
+  "Kyrill",
+  "Klaus",
+  "Friederike",
+  "Vaia"
+ ],
+ "P1": {
+  "per_storm": {
+   "Tatra": {
+    "eligible_patches": 299,
+    "entered": true,
+    "OR": 7.160359204441699,
+    "ci": [
+     4.090903584311041,
+     12.270560287943157
+    ],
+    "n_patches": 327
+   },
+   "Kyrill": {
+    "eligible_patches": 1275,
+    "entered": true,
+    "OR": 2.09088111950023,
+    "ci": [
+     1.782215011857099,
+     2.4172774973591418
+    ],
+    "n_patches": 1857
+   },
+   "Klaus": {
+    "eligible_patches": 939,
+    "entered": true,
+    "OR": 1.7691868036213576,
+    "ci": [
+     1.659102752410839,
+     1.879054061547629
+    ],
+    "n_patches": 1055
+   },
+   "Friederike": {
+    "eligible_patches": 3215,
+    "entered": true,
+    "OR": 5.266801856912136,
+    "ci": [
+     4.620985343127356,
+     5.989020353058519
+    ],
+    "n_patches": 4697
+   },
+   "Vaia": {
+    "eligible_patches": 1238,
+    "entered": true,
+    "OR": 1.7085624244274547,
+    "ci": [
+     1.5520624401996752,
+     1.8913965438646487
+    ],
+    "n_patches": 1468
+   }
+  },
+  "storms": [
+   "Friederike",
+   "Klaus",
+   "Kyrill",
+   "Tatra",
+   "Vaia"
+  ],
+  "OR": 2.0516288909868514,
+  "ci": [
+   1.9602831140731323,
+   2.1454445358773775
+  ],
+  "weights": {
+   "Friederike": 0.11972086514108524,
+   "Klaus": 0.5714691747327181,
+   "Kyrill": 0.09064893615168654,
+   "Tatra": 0.006959704985393,
+   "Vaia": 0.21120131898911718
+  },
+  "verdict": "forestry",
+  "sign_share": 1.0,
+  "P3_consistent": true,
+  "final": "forestry"
+ },
+ "P2_SB": {
+  "per_storm": {
+   "Gudrun": {
+    "eligible_patches": 2471,
+    "entered": true,
+    "OR": 1.723441762182174,
+    "ci": [
+     1.6249415724522454,
+     1.8348566675777913
+    ],
+    "n_patches": 3883
+   },
+   "Tatra": {
+    "eligible_patches": 183,
+    "entered": true,
+    "OR": 1.3280565119593788,
+    "ci": [
+     0.866167012878824,
+     2.072652752877838
+    ],
+    "n_patches": 327
+   },
+   "Kyrill": {
+    "entered": false,
+    "note": "no clean years after the map year"
+   },
+   "Klaus": {
+    "eligible_patches": 0,
+    "entered": false
+   },
+   "Friederike": {
+    "eligible_patches": 510,
+    "entered": true,
+    "OR": 1.9615551308937438,
+    "ci": [
+     1.6425143676011036,
+     2.304334185610274
+    ],
+    "n_patches": 4705
+   },
+   "Vaia": {
+    "eligible_patches": 530,
+    "entered": true,
+    "OR": 1.5362426182023075,
+    "ci": [
+     1.281164734859426,
+     1.8456455046653273
+    ],
+    "n_patches": 1393
+   }
+  },
+  "storms": [
+   "Friederike",
+   "Gudrun",
+   "Tatra",
+   "Vaia"
+  ],
+  "OR": 1.7230026015552637,
+  "ci": [
+   1.6302003055391172,
+   1.8180353790581016
+  ],
+  "weights": {
+   "Friederike": 0.10249065850503226,
+   "Gudrun": 0.7986511018871999,
+   "Tatra": 0.014774543467778602,
+   "Vaia": 0.08408369613998924
+  },
+  "verdict": "forestry",
+  "sign_share": 1.0,
+  "P3_consistent": true,
+  "final": "forestry"
+ },
+ "P2_SP": {
+  "per_storm": {
+   "Gudrun": {
+    "eligible_patches": 68,
+    "entered": true,
+    "OR": 2.0971296711906464,
+    "ci": [
+     1.7768437258014118,
+     2.448032418299748
+    ],
+    "n_patches": 3883
+   },
+   "Tatra": {
+    "eligible_patches": 3,
+    "entered": false
+   },
+   "Kyrill": {
+    "entered": false,
+    "note": "no clean years after the map year"
+   },
+   "Klaus": {
+    "eligible_patches": 0,
+    "entered": false
+   },
+   "Friederike": {
+    "eligible_patches": 5,
+    "entered": false
+   },
+   "Vaia": {
+    "eligible_patches": 26,
+    "entered": false
+   }
+  },
+  "storms": [
+   "Gudrun"
+  ],
+  "OR": 2.0971296711906464,
+  "ci": [
+   1.7768437258014118,
+   2.448032418299748
+  ],
+  "weights": {
+   "Gudrun": 1.0
+  },
+  "verdict": "forestry",
+  "sign_share": 1.0,
+  "P3_consistent": true,
+  "final": "forestry"
+ },
+ "P1_Gudrun_exploratory": {
+  "per_storm": {
+   "Gudrun": {
+    "eligible_patches": 3548,
+    "entered": true,
+    "OR": 5.7301832738483975,
+    "ci": [
+     4.916707309145879,
+     6.67711359378854
+    ],
+    "n_patches": 3873
+   }
+  },
+  "storms": [
+   "Gudrun"
+  ],
+  "OR": 5.7301832738483975,
+  "ci": [
+   4.916707309145879,
+   6.677113593788539
+  ],
+  "weights": {
+   "Gudrun": 1.0
+  },
+  "verdict": "forestry",
+  "sign_share": 1.0,
+  "P3_consistent": true,
+  "final": "forestry"
+ },
+ "K1": {
+  "P1": {
+   "placebo_OR": 0.9725436904377444,
+   "real_OR": 2.0516288909868514,
+   "placebo_by_storm": {
+    "Friederike": 0.8789615299511337,
+    "Klaus": 0.9226388072090398,
+    "Tatra": 1.6125214645303527,
+    "Vaia": 1.1681047154969864
+   },
+   "void": false
+  },
+  "P2_SB": {
+   "placebo_OR": 1.0259854340736103,
+   "real_OR": 1.7230026015552637,
+   "placebo_by_storm": {
+    "Friederike": 0.6030689107391384,
+    "Gudrun": 1.0901372436749712,
+    "Vaia": 1.102173779832687
+   },
+   "void": false
+  },
+  "P2_SP": {
+   "placebo_OR": 1.8068494839685958,
+   "real_OR": 2.0971296711906464,
+   "placebo_by_storm": {
+    "Gudrun": 1.8068494839685958
+   },
+   "void": true
+  }
+ },
+ "K6": {
+  "P1": {
+   "OR_by_patch_km": {
+    "2": 2.0761116587157837,
+    "5": 2.0516288909868514,
+    "10": 2.0137410524021746
+   },
+   "ratio": 1.030972505744573,
+   "pass_": true
+  },
+  "P2_SB": {
+   "OR_by_patch_km": {
+    "2": 1.737525285256988,
+    "5": 1.723002601555264,
+    "10": 1.7059611442890166
+   },
+   "ratio": 1.018502262536071,
+   "pass_": true
+  }
+ },
+ "secondary": {
+  "P1": {
+   "per_storm": {
+    "Tatra": {
+     "eligible_patches": 299,
+     "entered": true,
+     "OR": 4.363088920463461,
+     "ci": [
+      2.3882792688237675,
+      9.820097626607392
+     ],
+     "n_patches": 327
+    },
+    "Kyrill": {
+     "eligible_patches": 1275,
+     "entered": true,
+     "OR": 1.441574865857376,
+     "ci": [
+      1.1710788799123144,
+      1.8440440209861462
+     ],
+     "n_patches": 1857
+    },
+    "Klaus": {
+     "eligible_patches": 939,
+     "entered": true,
+     "OR": 1.685488326683115,
+     "ci": [
+      1.569631466738242,
+      1.82578937574976
+     ],
+     "n_patches": 1055
+    },
+    "Friederike": {
+     "eligible_patches": 3215,
+     "entered": true,
+     "OR": 11.706438311237646,
+     "ci": [
+      8.640543945012643,
+      16.39400388415247
+     ],
+     "n_patches": 4697
+    },
+    "Vaia": {
+     "eligible_patches": 1238,
+     "entered": true,
+     "OR": 1.5594011659765366,
+     "ci": [
+      1.3494086566440378,
+      1.8112790253494797
+     ],
+     "n_patches": 1468
+    }
+   },
+   "storms": [
+    "Friederike",
+    "Klaus",
+    "Kyrill",
+    "Tatra",
+    "Vaia"
+   ],
+   "OR": 1.8006304711405519,
+   "ci": [
+    1.6899368903088556,
+    1.912590940285106
+   ],
+   "weights": {
+    "Friederike": 0.04464173343785068,
+    "Klaus": 0.6628619691853851,
+    "Kyrill": 0.08198403505397396,
+    "Tatra": 0.008500374796268905,
+    "Vaia": 0.20201188752652127
+   },
+   "verdict": "forestry",
+   "sign_share": 1.0,
+   "P3_consistent": true,
+   "final": "forestry"
+  },
+  "P2_SB": {
+   "per_storm": {
+    "Gudrun": {
+     "eligible_patches": 2471,
+     "entered": true,
+     "OR": 1.919379584842181,
+     "ci": [
+      1.681886418888182,
+      2.161716029445744
+     ],
+     "n_patches": 3883
+    },
+    "Tatra": {
+     "eligible_patches": 183,
+     "entered": false,
+     "note": "no finite estimate (separation)"
+    },
+    "Kyrill": {
+     "entered": false,
+     "note": "no clean years after the map year"
+    },
+    "Klaus": {
+     "eligible_patches": 0,
+     "entered": false
+    },
+    "Friederike": {
+     "eligible_patches": 510,
+     "entered": true,
+     "OR": 2.5749385296565612,
+     "ci": [
+      1.732810845183449,
+      3.644382386104769
+     ],
+     "n_patches": 4705
+    },
+    "Vaia": {
+     "eligible_patches": 530,
+     "entered": true,
+     "OR": 1.3636317842647765,
+     "ci": [
+      1.0044924043120167,
+      1.7984306481083852
+     ],
+     "n_patches": 1393
+    }
+   },
+   "storms": [
+    "Friederike",
+    "Gudrun",
+    "Vaia"
+   ],
+   "OR": 1.8715024877072888,
+   "ci": [
+    1.6761913372673944,
+    2.091411684341951
+   ],
+   "weights": {
+    "Friederike": 0.09462978164205166,
+    "Gudrun": 0.7501418278257878,
+    "Vaia": 0.15522839053216056
+   },
+   "verdict": "forestry",
+   "sign_share": 1.0,
+   "P3_consistent": true,
+   "final": "forestry"
+  },
+  "P2_SP": {
+   "per_storm": {
+    "Gudrun": {
+     "eligible_patches": 68,
+     "entered": true,
+     "OR": 2.340239580681329,
+     "ci": [
+      1.5806891276119588,
+      3.2798352491265987
+     ],
+     "n_patches": 3883
+    },
+    "Tatra": {
+     "eligible_patches": 3,
+     "entered": false
+    },
+    "Kyrill": {
+     "entered": false,
+     "note": "no clean years after the map year"
+    },
+    "Klaus": {
+     "eligible_patches": 0,
+     "entered": false
+    },
+    "Friederike": {
+     "eligible_patches": 5,
+     "entered": false
+    },
+    "Vaia": {
+     "eligible_patches": 26,
+     "entered": false
+    }
+   },
+   "storms": [
+    "Gudrun"
+   ],
+   "OR": 2.340239580681329,
+   "ci": [
+    1.5806891276119588,
+    3.2798352491265987
+   ],
+   "weights": {
+    "Gudrun": 1.0
+   },
+   "verdict": "forestry",
+   "sign_share": 1.0,
+   "P3_consistent": true,
+   "final": "forestry"
+  }
+ },
+ "mode": "posthoc"
+}

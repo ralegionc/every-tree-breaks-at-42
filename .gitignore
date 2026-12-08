@@ -1,0 +1,5 @@
+data/raw/
+logs/
+__pycache__/
+*.part
+.pytest_cache/
