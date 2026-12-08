@@ -234,6 +234,16 @@ cells (round 1) or measured station gusts (round 2). Where the wind measurement 
 (round 3), stands in the same place and storm did not break alike: height and spruce raised the odds of loss in every
 storm tested. That last result is post-hoc, so it needs a fresh registered test to be confirmed.
 
+## Round 4 (pre-registered, not yet run)
+
+[PREREGISTRATION_ROUND4.md](PREREGISTRATION_ROUND4.md) is that test. It takes round 3's post-hoc rule, fixed in
+advance, to ten storms the project has not used (Per, Paula, Emma, Dagmar, Ivar, Herwart, Burglind, Alfrida, Sabine,
+Eunice). It also asks two new questions:
+- Do tall stands lose more only because they are exposed? Ridge position and distance to the forest edge are added.
+- What happened in the Landes? Klaus is tested with the French stand map (BD Foret), which does map maritime pine.
+
+Round 3's finding counts as confirmed only if both the height and the spruce contrasts replicate on the new storms.
+
 ## Run it
 
 ```
