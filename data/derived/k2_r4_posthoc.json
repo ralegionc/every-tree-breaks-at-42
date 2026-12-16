@@ -1,0 +1,170 @@
+{
+ "Per": {
+  "ETH_above_52N": {
+   "n": 1202140,
+   "spearman": 0.46060113749871817,
+   "median_abs_diff": 3.0,
+   "median_glclu": 22.0,
+   "median_ref": 22.0,
+   "validated": true
+  },
+  "n": 1202140,
+  "spearman": 0.46060113749871817,
+  "median_abs_diff": 3.0,
+  "median_glclu": 22.0,
+  "median_ref": 22.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Emma": {
+  "GEDI_below_52N": {
+   "n": 1228475,
+   "spearman": 0.6844996103044871,
+   "median_abs_diff": 2.0,
+   "median_glclu": 23.0,
+   "median_ref": 24.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 720987,
+   "spearman": 0.40460330842271536,
+   "median_abs_diff": 5.0,
+   "median_glclu": 21.0,
+   "median_ref": 25.0,
+   "validated": true
+  },
+  "n": 1949462,
+  "spearman": 0.4592323142210628,
+  "median_abs_diff": 3.0,
+  "median_glclu": 22.0,
+  "median_ref": 24.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Dagmar": {
+  "ETH_above_52N": {
+   "n": 1305795,
+   "spearman": 0.3940197365699184,
+   "median_abs_diff": 5.0,
+   "median_glclu": 22.0,
+   "median_ref": 17.0,
+   "validated": true
+  },
+  "n": 1305795,
+  "spearman": 0.3940197365699184,
+  "median_abs_diff": 5.0,
+  "median_glclu": 22.0,
+  "median_ref": 17.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Ivar": {
+  "ETH_above_52N": {
+   "n": 349917,
+   "spearman": 0.5647887220253165,
+   "median_abs_diff": 5.0,
+   "median_glclu": 20.0,
+   "median_ref": 14.0,
+   "validated": true
+  },
+  "n": 349917,
+  "spearman": 0.5647887220253165,
+  "median_abs_diff": 5.0,
+  "median_glclu": 20.0,
+  "median_ref": 14.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Herwart": {
+  "GEDI_below_52N": {
+   "n": 182168,
+   "spearman": 0.7729225824906831,
+   "median_abs_diff": 1.0,
+   "median_glclu": 22.0,
+   "median_ref": 22.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 809836,
+   "spearman": 0.18075993068793061,
+   "median_abs_diff": 3.0,
+   "median_glclu": 21.0,
+   "median_ref": 23.0,
+   "validated": true
+  },
+  "n": 992004,
+  "spearman": 0.31767594512320557,
+  "median_abs_diff": 3.0,
+  "median_glclu": 21.0,
+  "median_ref": 23.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Alfrida": {
+  "ETH_above_52N": {
+   "n": 1339535,
+   "spearman": 0.479089503060164,
+   "median_abs_diff": 3.0,
+   "median_glclu": 23.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "n": 1339535,
+  "spearman": 0.479089503060164,
+  "median_abs_diff": 3.0,
+  "median_glclu": 23.0,
+  "median_ref": 21.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Sabine": {
+  "GEDI_below_52N": {
+   "n": 129252,
+   "spearman": 0.8446321053735186,
+   "median_abs_diff": 2.0,
+   "median_glclu": 20.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 25581,
+   "spearman": 0.3000987965603966,
+   "median_abs_diff": 6.0,
+   "median_glclu": 17.0,
+   "median_ref": 23.0,
+   "validated": true
+  },
+  "n": 154833,
+  "spearman": 0.7078078494421883,
+  "median_abs_diff": 2.0,
+  "median_glclu": 20.0,
+  "median_ref": 22.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Eunice": {
+  "GEDI_below_52N": {
+   "n": 363275,
+   "spearman": 0.7749657542424249,
+   "median_abs_diff": 1.0,
+   "median_glclu": 21.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 628634,
+   "spearman": 0.44327998260095464,
+   "median_abs_diff": 4.0,
+   "median_glclu": 21.0,
+   "median_ref": 24.0,
+   "validated": true
+  },
+  "n": 991909,
+  "spearman": 0.4879038655290978,
+  "median_abs_diff": 3.0,
+  "median_glclu": 21.0,
+  "median_ref": 23.0,
+  "validated": true,
+  "pass_": false
+ }
+}

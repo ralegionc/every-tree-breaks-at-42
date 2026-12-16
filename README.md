@@ -234,15 +234,49 @@ cells (round 1) or measured station gusts (round 2). Where the wind measurement 
 (round 3), stands in the same place and storm did not break alike: height and spruce raised the odds of loss in every
 storm tested. That last result is post-hoc, so it needs a fresh registered test to be confirmed.
 
-## Round 4 (pre-registered, not yet run)
+## Round 4: new storms, exposure, and the Landes stand map
 
-[PREREGISTRATION_ROUND4.md](PREREGISTRATION_ROUND4.md) is that test. It takes round 3's post-hoc rule, fixed in
-advance, to ten storms the project has not used (Per, Paula, Emma, Dagmar, Ivar, Herwart, Burglind, Alfrida, Sabine,
-Eunice). It also asks two new questions:
-- Do tall stands lose more only because they are exposed? Ridge position and distance to the forest edge are added.
-- What happened in the Landes? Klaus is tested with the French stand map (BD Foret), which does map maritime pine.
+[PREREGISTRATION_ROUND4.md](PREREGISTRATION_ROUND4.md) set out to confirm round 3's post-hoc finding on ten storms
+the project had not used. Choices the plan left open are in [ROUND4_LOG.md](ROUND4_LOG.md), written before results.
 
-Round 3's finding counts as confirmed only if both the height and the spruce contrasts replicate on the new storms.
+**Registered verdicts: not confirmed, because the test could not run.**
+- **K4 leaves one storm in ten.** Domains are land where ERA5 gusts reached 25 m/s, and most of that forest was not
+  damaged. Only Herwart's damage-year loss reaches twice its calm-year rate (2.12). The others range from 0.40 to 1.37.
+  EFDA also detects less in some years (2008, 2012), which pushes several storm years below their baselines.
+- **K2 fails north of 52 N.** GLCLU heights agree with GEDI in every storm (Spearman 0.68 to 0.84) but not with the
+  ETH 2020 map (0.17 to 0.56). Averaging ETH to 30 m (post hoc) changes nothing. Herwart fails, so no storm is
+  left for the height test.
+- **Q1 (height): not testable. Q2 (spruce): void.** Herwart alone gives 1.29 for spruce vs broadleaf, but its
+  placebo year gives 1.69 and the next year 1.64: a bark-beetle wave, not a storm pulse. **Q3: not testable.**
+
+![Why round 4 could not run](figures/r4_why_untestable.png)
+
+**Part B, Klaus with BD Foret v1 (photos 1995 to 1997), ran as registered.**
+- K5 passes: pure maritime pine is 85 % of the Landes forest.
+- **Q4: maritime pine lost more than broadleaf in the same patch.** OR 2.19 (1.87 to 2.53), verdict forestry. The
+  placebo is 1.20 and K6 passes. Loss in 2009 was 25.5 % of at-risk pine against 1.1 % of broadleaf.
+- **Q5:** by the registered rule, taller pine lost more (OR 2.05 per doubling, CI above 1). But the bin profile
+  shows that number is driven by stands under 15 m. Inside pure pine the odds still peak at 17 m and fall to about
+  0.47 by 25 m, against 0.30 across all stands. Mixing stand types explains part of round 3's drop, not all of it.
+
+![Klaus inside pure pine](figures/r4_klaus_pine.png)
+
+**Post hoc (not registered): only the patches each storm visibly hit** (loss at least 2x the calm-year rate and at
+least 2 %).
+- Height per doubling: pooled 1.12 (1.05 to 1.19), with only half the storms pointing the same way. Herwart 2.56,
+  Eunice 1.02, Emma 0.94, Burglind 0.46. The pooled placebo is 1.35, larger than the effect.
+- Spruce vs broadleaf: pooled 1.34 (1.21 to 1.48). The placebo is 1.52, and K7 flags Herwart and Emma as beetle
+  waves.
+- Adding exposure (TPI, edge distance) leaves the height effect where it was (1.14).
+- Raising the floor to 5 % leaves three storms; height 1.44, placebo 1.58.
+
+![Post-hoc hit patches](figures/r4_hit_patches.png)
+
+**What four rounds add up to.** No round confirms a single breaking speed. Klaus shows a clear species effect
+(pine over broadleaf) and a hump-shaped height effect within pine. Round 3's "tall stands and spruce lose more
+everywhere" did not replicate on new storms: where storm years can be told apart from harvest and beetle years at
+all, the height and spruce contrasts are no bigger than in placebo years. A better round 5 would draw domains from
+mapped damage, not from a gust line.
 
 ## Run it
 
@@ -272,6 +306,15 @@ NBOOT=1000 R3_MODE=posthoc python src/analysis_r3.py
 R3_MODE=registered python src/recovery_r3.py
 R3_MODE=posthoc python src/recovery_r3.py
 python src/figures_r3.py
+# round 4
+python src/r4_domains.py && python src/r4_overlap.py && python src/r4_efda.py
+python src/r4_rasters.py hansen; python src/r4_rasters.py glclu 2000   # and 2005, 2010, 2015
+python src/r4_rasters.py species && python src/r4_build.py Per Paula Emma Dagmar Ivar Herwart Burglind Alfrida Sabine Eunice
+python src/r4_k2.py
+NBOOT=1000 python src/r4_analysis.py && python src/r4_recovery.py && python src/r4_analysis.py verdicts
+NBOOT=1000 python src/r4_posthoc.py
+python src/r4_partb.py build && NBOOT=1000 python src/r4_partb.py analyse
+python src/figures_r4.py
 python -m pytest tests
 ```
 

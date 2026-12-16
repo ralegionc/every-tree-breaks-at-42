@@ -160,3 +160,38 @@ def test_r3_tables_sane():
     assert d.cls.between(0, 12).all()
     r = d.groupby("year")[["n", "e1"]].sum()
     assert (r.e1 / r.n).idxmax() == 2009           # Klaus, January 2009
+
+
+def test_r4_fixed_years():
+    import r4_config as C
+    assert C.D("Dagmar") == 2012 and C.D("Herwart") == 2018 and C.D("Eunice") == 2022   # Jul-Dec -> Y+1
+    assert C.epoch("Alfrida") == 2015 and C.epoch("Herwart") == 2010
+    assert C.period("Ivar") == "2002..2006" and C.period("Herwart") == "2006..2010"
+    for s in C.R4:
+        assert min(C.baseline(s)) > max(C.epoch(s), int(C.period(s)[-4:]))           # calm years after both maps
+
+
+def test_r4_old_damage_years():
+    from r4_overlap import OLD_D
+    assert OLD_D["Klaus"] == 2009 and OLD_D["Vaia"] == 2019 and OLD_D["Tatra"] == 2005
+
+
+def test_bdforet_classes():
+    from r4_partb import bd_class
+    assert bd_class("vieille futaie de pin maritime") == 1
+    assert bd_class("m\u00e9lange de futaie de pin maritime et taillis") == -1
+    assert bd_class("for\u00eat ouverte de pin maritime") == -1
+    assert bd_class("m\u00e9lange de futaie de feuillus et taillis") == 3
+    assert bd_class("futaie mixte de pin maritime et feuillus") == -1
+    assert bd_class("grande lande") == -1
+
+
+def test_r4_tables_sane():
+    p = DER / "r4_height_Paula.parquet"
+    if not p.exists():
+        pytest.skip("round 4 not built")
+    d = pd.read_parquet(p)
+    assert (d.e1 <= d.n).all() and (d.e2 <= d.e1).all()
+    assert d.tb.between(0, 8).all() and d.eb.between(0, 5).all()
+    le = d.sle / d.n
+    assert ((le >= 0) & (le <= np.log1p(300) + 1e-6)).all()

@@ -1,0 +1,422 @@
+{
+ "nboot": 1000,
+ "K4": {
+  "Per": {
+   "D": 2007,
+   "rate_D": 0.015044307290246053,
+   "base": 0.01281235189078018,
+   "ratio": 1.1742034107783128,
+   "visible": false
+  },
+  "Paula": {
+   "D": 2008,
+   "rate_D": 0.00434674753616499,
+   "base": 0.010950514179043405,
+   "ratio": 0.39694460598787196,
+   "visible": false
+  },
+  "Emma": {
+   "D": 2008,
+   "rate_D": 0.005391417564886509,
+   "base": 0.008240104538205126,
+   "ratio": 0.6542899474016718,
+   "visible": false
+  },
+  "Dagmar": {
+   "D": 2012,
+   "rate_D": 0.0061832323746643545,
+   "base": 0.011988387996768428,
+   "ratio": 0.5157684566374643,
+   "visible": false
+  },
+  "Ivar": {
+   "D": 2014,
+   "rate_D": 0.005245982390246906,
+   "base": 0.004154217918271243,
+   "ratio": 1.262808666626231,
+   "visible": false
+  },
+  "Herwart": {
+   "D": 2018,
+   "rate_D": 0.0159930856770773,
+   "base": 0.00754494057457833,
+   "ratio": 2.1197099591431994,
+   "visible": true
+  },
+  "Burglind": {
+   "D": 2018,
+   "rate_D": 0.005824439020953398,
+   "base": 0.004585580434983114,
+   "ratio": 1.2701639636542206,
+   "visible": false
+  },
+  "Alfrida": {
+   "D": 2019,
+   "rate_D": 0.015581993899636375,
+   "base": 0.018528177644810965,
+   "ratio": 0.8409890167477047,
+   "visible": false
+  },
+  "Sabine": {
+   "D": 2020,
+   "rate_D": 0.004561142443973029,
+   "base": 0.00447205626836004,
+   "ratio": 1.0199206294078358,
+   "visible": false
+  },
+  "Eunice": {
+   "D": 2022,
+   "rate_D": 0.012987227072105038,
+   "base": 0.009448159650012099,
+   "ratio": 1.3745774365792398,
+   "visible": false
+  }
+ },
+ "K5": {
+  "Herwart": {
+   "spruce": 0.4108526064405597,
+   "pine": 0.011956774877880761,
+   "fir": 0.05630876708774692,
+   "broadleaf": 0.5208818515938126,
+   "pass_": true
+  }
+ },
+ "K2": {
+  "Paula": {
+   "GEDI_below_52N": {
+    "n": 33706,
+    "spearman": 0.7876038166213991,
+    "median_abs_diff": 2.0,
+    "median_glclu": 24.0,
+    "median_ref": 24.0,
+    "validated": true
+   },
+   "n": 33706,
+   "spearman": 0.7876038166213991,
+   "median_abs_diff": 2.0,
+   "median_glclu": 24.0,
+   "median_ref": 24.0,
+   "validated": true,
+   "pass_": true
+  },
+  "Per": {
+   "ETH_above_52N": {
+    "n": 1209182,
+    "spearman": 0.45849372280437667,
+    "median_abs_diff": 3.0,
+    "median_glclu": 22.0,
+    "median_ref": 22.0,
+    "validated": true
+   },
+   "n": 1209182,
+   "spearman": 0.45849372280437667,
+   "median_abs_diff": 3.0,
+   "median_glclu": 22.0,
+   "median_ref": 22.0,
+   "validated": true,
+   "pass_": false
+  },
+  "Emma": {
+   "GEDI_below_52N": {
+    "n": 1228475,
+    "spearman": 0.6844996103044871,
+    "median_abs_diff": 2.0,
+    "median_glclu": 23.0,
+    "median_ref": 24.0,
+    "validated": true
+   },
+   "ETH_above_52N": {
+    "n": 724194,
+    "spearman": 0.3981756625707213,
+    "median_abs_diff": 5.0,
+    "median_glclu": 21.0,
+    "median_ref": 25.0,
+    "validated": true
+   },
+   "n": 1952669,
+   "spearman": 0.4560492825642991,
+   "median_abs_diff": 3.0,
+   "median_glclu": 22.0,
+   "median_ref": 24.0,
+   "validated": true,
+   "pass_": false
+  },
+  "Dagmar": {
+   "ETH_above_52N": {
+    "n": 1015928,
+    "spearman": 0.404856132400713,
+    "median_abs_diff": 5.0,
+    "median_glclu": 22.0,
+    "median_ref": 18.0,
+    "validated": true
+   },
+   "n": 1015928,
+   "spearman": 0.404856132400713,
+   "median_abs_diff": 5.0,
+   "median_glclu": 22.0,
+   "median_ref": 18.0,
+   "validated": true,
+   "pass_": false
+  },
+  "Ivar": {
+   "ETH_above_52N": {
+    "n": 351075,
+    "spearman": 0.5642647472693462,
+    "median_abs_diff": 5.0,
+    "median_glclu": 20.0,
+    "median_ref": 14.0,
+    "validated": true
+   },
+   "n": 351075,
+   "spearman": 0.5642647472693462,
+   "median_abs_diff": 5.0,
+   "median_glclu": 20.0,
+   "median_ref": 14.0,
+   "validated": true,
+   "pass_": true
+  },
+  "Herwart": {
+   "GEDI_below_52N": {
+    "n": 182168,
+    "spearman": 0.7729225824906831,
+    "median_abs_diff": 1.0,
+    "median_glclu": 22.0,
+    "median_ref": 22.0,
+    "validated": true
+   },
+   "ETH_above_52N": {
+    "n": 814170,
+    "spearman": 0.17440188280693633,
+    "median_abs_diff": 3.0,
+    "median_glclu": 21.0,
+    "median_ref": 23.0,
+    "validated": true
+   },
+   "n": 996338,
+   "spearman": 0.3119405644555351,
+   "median_abs_diff": 3.0,
+   "median_glclu": 21.0,
+   "median_ref": 23.0,
+   "validated": true,
+   "pass_": false
+  },
+  "Burglind": {
+   "GEDI_below_52N": {
+    "n": 239691,
+    "spearman": 0.7792817457226804,
+    "median_abs_diff": 2.0,
+    "median_glclu": 20.0,
+    "median_ref": 21.0,
+    "validated": true
+   },
+   "n": 239691,
+   "spearman": 0.7792817457226804,
+   "median_abs_diff": 2.0,
+   "median_glclu": 20.0,
+   "median_ref": 21.0,
+   "validated": true,
+   "pass_": true
+  },
+  "Alfrida": {
+   "ETH_above_52N": {
+    "n": 1299955,
+    "spearman": 0.4963308049139218,
+    "median_abs_diff": 3.0,
+    "median_glclu": 23.0,
+    "median_ref": 22.0,
+    "validated": true
+   },
+   "n": 1299955,
+   "spearman": 0.4963308049139218,
+   "median_abs_diff": 3.0,
+   "median_glclu": 23.0,
+   "median_ref": 22.0,
+   "validated": true,
+   "pass_": false
+  },
+  "Sabine": {
+   "GEDI_below_52N": {
+    "n": 129252,
+    "spearman": 0.8446321053735186,
+    "median_abs_diff": 2.0,
+    "median_glclu": 20.0,
+    "median_ref": 21.0,
+    "validated": true
+   },
+   "ETH_above_52N": {
+    "n": 25715,
+    "spearman": 0.2927910302371031,
+    "median_abs_diff": 6.0,
+    "median_glclu": 17.0,
+    "median_ref": 23.0,
+    "validated": true
+   },
+   "n": 154967,
+   "spearman": 0.7054434292372452,
+   "median_abs_diff": 2.0,
+   "median_glclu": 20.0,
+   "median_ref": 22.0,
+   "validated": true,
+   "pass_": true
+  },
+  "Eunice": {
+   "GEDI_below_52N": {
+    "n": 363275,
+    "spearman": 0.7749657542424249,
+    "median_abs_diff": 1.0,
+    "median_glclu": 21.0,
+    "median_ref": 21.0,
+    "validated": true
+   },
+   "ETH_above_52N": {
+    "n": 545328,
+    "spearman": 0.38852028324101817,
+    "median_abs_diff": 5.0,
+    "median_glclu": 21.0,
+    "median_ref": 24.0,
+    "validated": true
+   },
+   "n": 908603,
+   "spearman": 0.4493486580027086,
+   "median_abs_diff": 3.0,
+   "median_glclu": 21.0,
+   "median_ref": 23.0,
+   "validated": true,
+   "pass_": false
+  }
+ },
+ "Q1_storms_candidates": [],
+ "Q2_storms_candidates": [
+  "Herwart"
+ ],
+ "K1": {
+  "Q2": {
+   "placebo_OR": 1.6886472986007275,
+   "real_OR": 1.2871289866822198,
+   "by_storm": {
+    "Herwart": 1.6886472986007275
+   },
+   "void": true
+  }
+ },
+ "K7": {
+  "Herwart": {
+   "OR_D": 1.2871289866822198,
+   "OR_D1": 1.6394862258977587,
+   "flagged": true
+  }
+ },
+ "K6": {
+  "Q2": {
+   "OR_by_patch_km": {
+    "2": 1.3373973929188978,
+    "5": 1.2871289866822198,
+    "10": 1.2914840569863297
+   },
+   "ratio": 1.0390546765373165,
+   "pass_": true
+  }
+ },
+ "Q1": {
+  "per_storm": {},
+  "storms": []
+ },
+ "Q2": {
+  "per_storm": {
+   "Herwart": {
+    "eligible_patches": 1218,
+    "entered": true,
+    "OR": 1.2871289866822198,
+    "ci": [
+     1.1544875372156278,
+     1.4355204471157594
+    ],
+    "n_patches": 3257,
+    "px_D": 28614656
+   }
+  },
+  "storms": [
+   "Herwart"
+  ],
+  "OR": 1.2871289866822198,
+  "ci": [
+   1.1544875372156278,
+   1.4355204471157594
+  ],
+  "weights": {
+   "Herwart": 1.0
+  },
+  "verdict": "inconclusive",
+  "sign_share": 1.0,
+  "final": "inconclusive",
+  "leave_out": {
+   "storm": "Herwart",
+   "note": "only one storm",
+   "lo_above_1": false
+  },
+  "K7_flagged": [
+   "Herwart"
+  ]
+ },
+ "Q3": {
+  "per_storm": {},
+  "storms": []
+ },
+ "secondary": {
+  "Q1": {
+   "per_storm": {},
+   "storms": []
+  },
+  "Q2": {
+   "per_storm": {
+    "Herwart": {
+     "eligible_patches": null,
+     "entered": true,
+     "OR": 1.3379302300003844,
+     "ci": [
+      1.0089611379656622,
+      1.858104533121155
+     ],
+     "n_patches": 3257,
+     "px_D": 28614656
+    }
+   },
+   "storms": [
+    "Herwart"
+   ],
+   "OR": 1.3379302300003844,
+   "ci": [
+    1.0089611379656622,
+    1.858104533121155
+   ],
+   "weights": {
+    "Herwart": 1.0
+   },
+   "verdict": "inconclusive",
+   "sign_share": 1.0,
+   "final": "inconclusive"
+  }
+ },
+ "K3": {
+  "H2": {
+   "note": "no storms entered"
+  },
+  "H1": {
+   "note": "no storms entered"
+  },
+  "SB1": {
+   "median_OR": 1.0025511011833614,
+   "ci_covers_1": 0.95,
+   "pass_": true
+  },
+  "HX": {
+   "note": "no storms entered"
+  }
+ },
+ "verdicts": {
+  "Q1": "not testable",
+  "Q2": "void",
+  "Q3": "not testable",
+  "overall": "not confirmed"
+ }
+}

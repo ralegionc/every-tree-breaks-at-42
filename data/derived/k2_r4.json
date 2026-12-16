@@ -1,0 +1,204 @@
+{
+ "Paula": {
+  "GEDI_below_52N": {
+   "n": 33706,
+   "spearman": 0.7876038166213991,
+   "median_abs_diff": 2.0,
+   "median_glclu": 24.0,
+   "median_ref": 24.0,
+   "validated": true
+  },
+  "n": 33706,
+  "spearman": 0.7876038166213991,
+  "median_abs_diff": 2.0,
+  "median_glclu": 24.0,
+  "median_ref": 24.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Per": {
+  "ETH_above_52N": {
+   "n": 1209182,
+   "spearman": 0.45849372280437667,
+   "median_abs_diff": 3.0,
+   "median_glclu": 22.0,
+   "median_ref": 22.0,
+   "validated": true
+  },
+  "n": 1209182,
+  "spearman": 0.45849372280437667,
+  "median_abs_diff": 3.0,
+  "median_glclu": 22.0,
+  "median_ref": 22.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Emma": {
+  "GEDI_below_52N": {
+   "n": 1228475,
+   "spearman": 0.6844996103044871,
+   "median_abs_diff": 2.0,
+   "median_glclu": 23.0,
+   "median_ref": 24.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 724194,
+   "spearman": 0.3981756625707213,
+   "median_abs_diff": 5.0,
+   "median_glclu": 21.0,
+   "median_ref": 25.0,
+   "validated": true
+  },
+  "n": 1952669,
+  "spearman": 0.4560492825642991,
+  "median_abs_diff": 3.0,
+  "median_glclu": 22.0,
+  "median_ref": 24.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Dagmar": {
+  "ETH_above_52N": {
+   "n": 1015928,
+   "spearman": 0.404856132400713,
+   "median_abs_diff": 5.0,
+   "median_glclu": 22.0,
+   "median_ref": 18.0,
+   "validated": true
+  },
+  "n": 1015928,
+  "spearman": 0.404856132400713,
+  "median_abs_diff": 5.0,
+  "median_glclu": 22.0,
+  "median_ref": 18.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Ivar": {
+  "ETH_above_52N": {
+   "n": 351075,
+   "spearman": 0.5642647472693462,
+   "median_abs_diff": 5.0,
+   "median_glclu": 20.0,
+   "median_ref": 14.0,
+   "validated": true
+  },
+  "n": 351075,
+  "spearman": 0.5642647472693462,
+  "median_abs_diff": 5.0,
+  "median_glclu": 20.0,
+  "median_ref": 14.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Herwart": {
+  "GEDI_below_52N": {
+   "n": 182168,
+   "spearman": 0.7729225824906831,
+   "median_abs_diff": 1.0,
+   "median_glclu": 22.0,
+   "median_ref": 22.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 814170,
+   "spearman": 0.17440188280693633,
+   "median_abs_diff": 3.0,
+   "median_glclu": 21.0,
+   "median_ref": 23.0,
+   "validated": true
+  },
+  "n": 996338,
+  "spearman": 0.3119405644555351,
+  "median_abs_diff": 3.0,
+  "median_glclu": 21.0,
+  "median_ref": 23.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Burglind": {
+  "GEDI_below_52N": {
+   "n": 239691,
+   "spearman": 0.7792817457226804,
+   "median_abs_diff": 2.0,
+   "median_glclu": 20.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "n": 239691,
+  "spearman": 0.7792817457226804,
+  "median_abs_diff": 2.0,
+  "median_glclu": 20.0,
+  "median_ref": 21.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Alfrida": {
+  "ETH_above_52N": {
+   "n": 1299955,
+   "spearman": 0.4963308049139218,
+   "median_abs_diff": 3.0,
+   "median_glclu": 23.0,
+   "median_ref": 22.0,
+   "validated": true
+  },
+  "n": 1299955,
+  "spearman": 0.4963308049139218,
+  "median_abs_diff": 3.0,
+  "median_glclu": 23.0,
+  "median_ref": 22.0,
+  "validated": true,
+  "pass_": false
+ },
+ "Sabine": {
+  "GEDI_below_52N": {
+   "n": 129252,
+   "spearman": 0.8446321053735186,
+   "median_abs_diff": 2.0,
+   "median_glclu": 20.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 25715,
+   "spearman": 0.2927910302371031,
+   "median_abs_diff": 6.0,
+   "median_glclu": 17.0,
+   "median_ref": 23.0,
+   "validated": true
+  },
+  "n": 154967,
+  "spearman": 0.7054434292372452,
+  "median_abs_diff": 2.0,
+  "median_glclu": 20.0,
+  "median_ref": 22.0,
+  "validated": true,
+  "pass_": true
+ },
+ "Eunice": {
+  "GEDI_below_52N": {
+   "n": 363275,
+   "spearman": 0.7749657542424249,
+   "median_abs_diff": 1.0,
+   "median_glclu": 21.0,
+   "median_ref": 21.0,
+   "validated": true
+  },
+  "ETH_above_52N": {
+   "n": 545328,
+   "spearman": 0.38852028324101817,
+   "median_abs_diff": 5.0,
+   "median_glclu": 21.0,
+   "median_ref": 24.0,
+   "validated": true
+  },
+  "n": 908603,
+  "spearman": 0.4493486580027086,
+  "median_abs_diff": 3.0,
+  "median_glclu": 21.0,
+  "median_ref": 23.0,
+  "validated": true,
+  "pass_": false
+ }
+}

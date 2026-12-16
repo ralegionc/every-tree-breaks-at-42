@@ -1,0 +1,789 @@
+{
+ "note": "post hoc, not pre-registered",
+ "nboot": 1000,
+ "floor2": {
+  "selection": {
+   "Per": {
+    "patches_all": 363,
+    "patches_hit": 56,
+    "px_D_hit": 797029,
+    "rate_D_hit": 0.03433626630900507,
+    "rate_base_hit": 0.008622782621855122
+   },
+   "Paula": {
+    "patches_all": 208,
+    "patches_hit": 6,
+    "px_D_hit": 74412,
+    "rate_D_hit": 0.034174595495350214,
+    "rate_base_hit": 0.008402839120920096
+   },
+   "Emma": {
+    "patches_all": 18279,
+    "patches_hit": 462,
+    "px_D_hit": 4011353,
+    "rate_D_hit": 0.03995185664288334,
+    "rate_base_hit": 0.0090470689166669
+   },
+   "Dagmar": {
+    "patches_all": 4959,
+    "patches_hit": 153,
+    "px_D_hit": 2082982,
+    "rate_D_hit": 0.038208203431426675,
+    "rate_base_hit": 0.00905013393906968
+   },
+   "Ivar": {
+    "patches_all": 18,
+    "patches_hit": 1,
+    "px_D_hit": 8824,
+    "rate_D_hit": 0.023798730734360833,
+    "rate_base_hit": 0.0045469177530983425
+   },
+   "Herwart": {
+    "patches_all": 3260,
+    "patches_hit": 522,
+    "px_D_hit": 4284688,
+    "rate_D_hit": 0.05578819274588955,
+    "rate_base_hit": 0.009089598024544834
+   },
+   "Burglind": {
+    "patches_all": 2493,
+    "patches_hit": 83,
+    "px_D_hit": 544530,
+    "rate_D_hit": 0.058490808587222005,
+    "rate_base_hit": 0.00457962905677126
+   },
+   "Alfrida": {
+    "patches_all": 651,
+    "patches_hit": 49,
+    "px_D_hit": 558787,
+    "rate_D_hit": 0.04124111691932704,
+    "rate_base_hit": 0.012973805008108628
+   },
+   "Sabine": {
+    "patches_all": 2361,
+    "patches_hit": 76,
+    "px_D_hit": 360668,
+    "rate_D_hit": 0.03418101966351326,
+    "rate_base_hit": 0.0058729979147868015
+   },
+   "Eunice": {
+    "patches_all": 13084,
+    "patches_hit": 1102,
+    "px_D_hit": 6827953,
+    "rate_D_hit": 0.04437098497895343,
+    "rate_base_hit": 0.010150423452994176
+   }
+  },
+  "storms": [
+   "Per",
+   "Emma",
+   "Dagmar",
+   "Herwart",
+   "Burglind",
+   "Alfrida",
+   "Sabine",
+   "Eunice"
+  ],
+  "all": {
+   "Q1": {
+    "per_storm": {
+     "Per": {
+      "eligible_patches": 56,
+      "entered": true,
+      "OR": 0.8717601312473995,
+      "ci": [
+       0.4915922627743614,
+       1.468363516333394
+      ],
+      "n_patches": 56,
+      "px_D": 796965
+     },
+     "Emma": {
+      "eligible_patches": 404,
+      "entered": true,
+      "OR": 0.935997262319981,
+      "ci": [
+       0.7854754657254536,
+       1.1265523009529796
+      ],
+      "n_patches": 462,
+      "px_D": 4011353
+     },
+     "Dagmar": {
+      "eligible_patches": 150,
+      "entered": true,
+      "OR": 0.8358830875146167,
+      "ci": [
+       0.5622998799346391,
+       1.3006612119124505
+      ],
+      "n_patches": 153,
+      "px_D": 2082982
+     },
+     "Herwart": {
+      "eligible_patches": 491,
+      "entered": true,
+      "OR": 2.5602014720685546,
+      "ci": [
+       2.1449152869267,
+       3.027635455814531
+      ],
+      "n_patches": 522,
+      "px_D": 4284688
+     },
+     "Burglind": {
+      "eligible_patches": 71,
+      "entered": true,
+      "OR": 0.45900039784566954,
+      "ci": [
+       0.340956824037293,
+       0.6446956355428288
+      ],
+      "n_patches": 83,
+      "px_D": 544530
+     },
+     "Alfrida": {
+      "eligible_patches": 49,
+      "entered": true,
+      "OR": 24.288318914957628,
+      "ci": [
+       10.713019027496486,
+       61.19055252364138
+      ],
+      "n_patches": 49,
+      "px_D": 558787
+     },
+     "Sabine": {
+      "eligible_patches": 66,
+      "entered": true,
+      "OR": 1.3677465446834887,
+      "ci": [
+       0.8149879703828893,
+       2.1775401313204306
+      ],
+      "n_patches": 76,
+      "px_D": 360668
+     },
+     "Eunice": {
+      "eligible_patches": 955,
+      "entered": true,
+      "OR": 1.0205191735804695,
+      "ci": [
+       0.9427314431213575,
+       1.098869677002145
+      ],
+      "n_patches": 1102,
+      "px_D": 6827953
+     }
+    },
+    "storms": [
+     "Alfrida",
+     "Burglind",
+     "Dagmar",
+     "Emma",
+     "Eunice",
+     "Herwart",
+     "Per",
+     "Sabine"
+    ],
+    "OR": 1.1220926991418647,
+    "ci": [
+     1.0519339108747876,
+     1.1924475699429007
+    ],
+    "weights": {
+     "Per": 0.012501875322630482,
+     "Emma": 0.1252075813475423,
+     "Dagmar": 0.02169007477162801,
+     "Herwart": 0.13355843718192117,
+     "Burglind": 0.038512415066880426,
+     "Alfrida": 0.004690461698203707,
+     "Sabine": 0.01730670527470777,
+     "Eunice": 0.6465324493364861
+    },
+    "verdict": "Virot",
+    "sign_share": 0.5,
+    "final": "mixed",
+    "K1": {
+     "placebo_OR": 1.3513091716638999,
+     "by_storm": {
+      "Alfrida": 0.4120776473040292,
+      "Burglind": 1.1812899885625878,
+      "Dagmar": 0.8676210079814553,
+      "Emma": 1.5127964706555583,
+      "Eunice": 1.3440838392321517,
+      "Herwart": 1.5748902809018763,
+      "Per": 0.3788113101554186,
+      "Sabine": 1.818800298710409
+     },
+     "void": true
+    }
+   },
+   "Q2": {
+    "per_storm": {
+     "Per": {
+      "eligible_patches": 32,
+      "entered": true,
+      "OR": 0.9584669861024873,
+      "ci": [
+       0.6323038819388493,
+       1.4423396704174503
+      ],
+      "n_patches": 56,
+      "px_D": 874323
+     },
+     "Emma": {
+      "eligible_patches": 211,
+      "entered": true,
+      "OR": 1.205779958715587,
+      "ci": [
+       0.9927041735243266,
+       1.4683129898750018
+      ],
+      "n_patches": 462,
+      "px_D": 4707651
+     },
+     "Dagmar": {
+      "eligible_patches": 10,
+      "entered": false
+     },
+     "Herwart": {
+      "eligible_patches": 241,
+      "entered": true,
+      "OR": 1.486715962023748,
+      "ci": [
+       1.2761029656920877,
+       1.7651443730575058
+      ],
+      "n_patches": 522,
+      "px_D": 4853870
+     },
+     "Burglind": {
+      "eligible_patches": 3,
+      "entered": false
+     },
+     "Alfrida": {
+      "eligible_patches": 14,
+      "entered": false
+     },
+     "Sabine": {
+      "eligible_patches": 7,
+      "entered": false
+     },
+     "Eunice": {
+      "eligible_patches": 103,
+      "entered": true,
+      "OR": 1.3637470583692024,
+      "ci": [
+       1.1310893521685672,
+       1.6894200636254377
+      ],
+      "n_patches": 1102,
+      "px_D": 6988003
+     }
+    },
+    "storms": [
+     "Emma",
+     "Eunice",
+     "Herwart",
+     "Per"
+    ],
+    "OR": 1.3370765208004065,
+    "ci": [
+     1.2149925064206921,
+     1.4813571923243565
+    ],
+    "weights": {
+     "Per": 0.06072598423705837,
+     "Emma": 0.27127391718930505,
+     "Herwart": 0.4061135345612422,
+     "Eunice": 0.26188656401239446
+    },
+    "verdict": "inconclusive",
+    "sign_share": 0.75,
+    "final": "inconclusive",
+    "K1": {
+     "placebo_OR": 1.5224274408304679,
+     "by_storm": {
+      "Emma": 1.7374660512347515,
+      "Eunice": 1.029823286911539,
+      "Herwart": 1.8123022493759613,
+      "Per": 1.4195890339335695
+     },
+     "void": true
+    },
+    "K7": {
+     "Emma": {
+      "OR_D": 1.205779958715587,
+      "OR_D1": 1.6264122878921747,
+      "flagged": true
+     },
+     "Eunice": {
+      "OR_D": 1.3637470583692024,
+      "OR_D1": 1.077857162381376,
+      "flagged": false
+     },
+     "Herwart": {
+      "OR_D": 1.486715962023748,
+      "OR_D1": 1.8284753285170692,
+      "flagged": true
+     },
+     "Per": {
+      "OR_D": 0.9584669861024873,
+      "OR_D1": 0.9475729642771932,
+      "flagged": false
+     }
+    },
+    "leave_out": {
+     "storm": "Herwart",
+     "weight": 0.4061135345612422,
+     "OR": 1.2435158408056664,
+     "ci": [
+      1.0893817690873224,
+      1.434197661221225
+     ]
+    }
+   },
+   "Q3": {
+    "per_storm": {
+     "Alfrida": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 12.615648084187443,
+      "ci": [
+       6.8889942094228855,
+       25.04404455296042
+      ],
+      "n_patches": 49,
+      "px_D": 558787
+     },
+     "Burglind": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 0.3563953838523939,
+      "ci": [
+       0.27302197061332395,
+       0.49792471587134507
+      ],
+      "n_patches": 83,
+      "px_D": 544530
+     },
+     "Dagmar": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 0.5282292759187773,
+      "ci": [
+       0.3471349246893349,
+       0.8004684350132808
+      ],
+      "n_patches": 153,
+      "px_D": 2082982
+     },
+     "Emma": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 0.8043898578451857,
+      "ci": [
+       0.6707235027757312,
+       0.9685597356375808
+      ],
+      "n_patches": 462,
+      "px_D": 4011353
+     },
+     "Eunice": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 1.1647364801984246,
+      "ci": [
+       1.0767477095532618,
+       1.2566644623159824
+      ],
+      "n_patches": 1102,
+      "px_D": 6827953
+     },
+     "Herwart": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 2.136164433429906,
+      "ci": [
+       1.79458864666068,
+       2.527197566284643
+      ],
+      "n_patches": 522,
+      "px_D": 4284688
+     },
+     "Per": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 0.9104816162673666,
+      "ci": [
+       0.4532098073748782,
+       1.6469554865125138
+      ],
+      "n_patches": 56,
+      "px_D": 796965
+     },
+     "Sabine": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 1.0281939638817277,
+      "ci": [
+       0.664504953065799,
+       1.6400238931597528
+      ],
+      "n_patches": 76,
+      "px_D": 360668
+     }
+    },
+    "storms": [
+     "Alfrida",
+     "Burglind",
+     "Dagmar",
+     "Emma",
+     "Eunice",
+     "Herwart",
+     "Per",
+     "Sabine"
+    ],
+    "OR": 1.1447286833358086,
+    "ci": [
+     1.0763054451701484,
+     1.217721325548095
+    ],
+    "weights": {
+     "Alfrida": 0.009226851605295327,
+     "Burglind": 0.045152517720277154,
+     "Dagmar": 0.02287961538472387,
+     "Emma": 0.11412173104716582,
+     "Eunice": 0.6473942567356626,
+     "Herwart": 0.13089918429481168,
+     "Per": 0.009174555896010052,
+     "Sabine": 0.02115128731605348
+    },
+    "verdict": "Virot",
+    "sign_share": 0.5,
+    "final": "mixed",
+    "kept_share": 1.1733769218935763
+   }
+  },
+  "height_K2_pass_only": {
+   "per_storm": {
+    "Burglind": {
+     "eligible_patches": 71,
+     "entered": true,
+     "OR": 0.45900039784566954,
+     "ci": [
+      0.3454573474949556,
+      0.6747018686295291
+     ],
+     "n_patches": 83,
+     "px_D": 544530
+    },
+    "Sabine": {
+     "eligible_patches": 66,
+     "entered": true,
+     "OR": 1.3677465446834887,
+     "ci": [
+      0.8476249272339336,
+      2.0848940212814178
+     ],
+     "n_patches": 76,
+     "px_D": 360668
+    }
+   },
+   "storms": [
+    "Burglind",
+    "Sabine"
+   ],
+   "OR": 0.6642802845760741,
+   "ci": [
+    0.5152180889593577,
+    0.8871282748433575
+   ],
+   "weights": {
+    "Burglind": 0.6614491387025709,
+    "Sabine": 0.33855086129742906
+   },
+   "verdict": "inconclusive",
+   "sign_share": 0.5,
+   "final": "mixed"
+  }
+ },
+ "floor5": {
+  "selection": {
+   "Per": {
+    "patches_all": 363,
+    "patches_hit": 5,
+    "px_D_hit": 96421,
+    "rate_D_hit": 0.058763132512626916,
+    "rate_base_hit": 0.01021968352878388
+   },
+   "Paula": {
+    "patches_all": 208,
+    "patches_hit": 1,
+    "px_D_hit": 16470,
+    "rate_D_hit": 0.059077109896782026,
+    "rate_base_hit": 0.010347864376926464
+   },
+   "Emma": {
+    "patches_all": 18279,
+    "patches_hit": 89,
+    "px_D_hit": 799921,
+    "rate_D_hit": 0.0816593138572434,
+    "rate_base_hit": 0.011561197177253336
+   },
+   "Dagmar": {
+    "patches_all": 4959,
+    "patches_hit": 21,
+    "px_D_hit": 296631,
+    "rate_D_hit": 0.08708125583637584,
+    "rate_base_hit": 0.012364634057707682
+   },
+   "Ivar": {
+    "patches_all": 18,
+    "patches_hit": 0,
+    "px_D_hit": 0,
+    "rate_D_hit": NaN,
+    "rate_base_hit": null
+   },
+   "Herwart": {
+    "patches_all": 3260,
+    "patches_hit": 188,
+    "px_D_hit": 1546707,
+    "rate_D_hit": 0.0998573097554999,
+    "rate_base_hit": 0.012140066437285501
+   },
+   "Burglind": {
+    "patches_all": 2493,
+    "patches_hit": 22,
+    "px_D_hit": 154689,
+    "rate_D_hit": 0.12998338601969112,
+    "rate_base_hit": 0.0027000877043651776
+   },
+   "Alfrida": {
+    "patches_all": 651,
+    "patches_hit": 10,
+    "px_D_hit": 112124,
+    "rate_D_hit": 0.07682565730798045,
+    "rate_base_hit": 0.018257587353111907
+   },
+   "Sabine": {
+    "patches_all": 2361,
+    "patches_hit": 17,
+    "px_D_hit": 42806,
+    "rate_D_hit": 0.0716955566976592,
+    "rate_base_hit": 0.008536006007386633
+   },
+   "Eunice": {
+    "patches_all": 13084,
+    "patches_hit": 271,
+    "px_D_hit": 1357423,
+    "rate_D_hit": 0.09710606052792681,
+    "rate_base_hit": 0.01336743504558789
+   }
+  },
+  "storms": [
+   "Emma",
+   "Herwart",
+   "Eunice"
+  ],
+  "all": {
+   "Q1": {
+    "per_storm": {
+     "Emma": {
+      "eligible_patches": 78,
+      "entered": true,
+      "OR": 1.0009870339936602,
+      "ci": [
+       0.6694160031465374,
+       1.5261610354342598
+      ],
+      "n_patches": 89,
+      "px_D": 799921
+     },
+     "Herwart": {
+      "eligible_patches": 175,
+      "entered": true,
+      "OR": 3.499884682207142,
+      "ci": [
+       2.6047555884506624,
+       4.875931926367059
+      ],
+      "n_patches": 188,
+      "px_D": 1546707
+     },
+     "Eunice": {
+      "eligible_patches": 214,
+      "entered": true,
+      "OR": 1.0991244874861226,
+      "ci": [
+       0.9119456728916969,
+       1.340576194720765
+      ],
+      "n_patches": 271,
+      "px_D": 1357423
+     }
+    },
+    "storms": [
+     "Emma",
+     "Eunice",
+     "Herwart"
+    ],
+    "OR": 1.4378371089849233,
+    "ci": [
+     1.2490727095713263,
+     1.6798285156170136
+    ],
+    "weights": {
+     "Emma": 0.1359703845285378,
+     "Herwart": 0.24291062411182754,
+     "Eunice": 0.6211189913596347
+    },
+    "verdict": "inconclusive",
+    "sign_share": 1.0,
+    "final": "inconclusive",
+    "K1": {
+     "placebo_OR": 1.5790975163059697,
+     "by_storm": {
+      "Emma": 2.4567405327598713,
+      "Eunice": 1.2978415509868984,
+      "Herwart": 2.036040794907141
+     },
+     "void": true
+    }
+   },
+   "Q2": {
+    "per_storm": {
+     "Emma": {
+      "eligible_patches": 36,
+      "entered": true,
+      "OR": 1.2582778537492558,
+      "ci": [
+       0.7787767173110818,
+       1.942633855802378
+      ],
+      "n_patches": 89,
+      "px_D": 939624
+     },
+     "Herwart": {
+      "eligible_patches": 108,
+      "entered": true,
+      "OR": 1.4245899173490937,
+      "ci": [
+       1.1039107478216474,
+       1.8273652506594236
+      ],
+      "n_patches": 188,
+      "px_D": 1744280
+     },
+     "Eunice": {
+      "eligible_patches": 27,
+      "entered": false
+     }
+    },
+    "storms": [
+     "Emma",
+     "Herwart"
+    ],
+    "OR": 1.3852987980203213,
+    "ci": [
+     1.1095128664095626,
+     1.71981383466094
+    ],
+    "weights": {
+     "Emma": 0.22529516567021554,
+     "Herwart": 0.7747048343297845
+    },
+    "verdict": "inconclusive",
+    "sign_share": 1.0,
+    "final": "inconclusive",
+    "K1": {
+     "placebo_OR": 2.070017088231809,
+     "by_storm": {
+      "Emma": 1.8290967130129705,
+      "Herwart": 2.1458605181515775
+     },
+     "void": true
+    },
+    "K7": {
+     "Emma": {
+      "OR_D": 1.2582778537492558,
+      "OR_D1": 2.6897204046080994,
+      "flagged": true
+     },
+     "Herwart": {
+      "OR_D": 1.4245899173490937,
+      "OR_D1": 1.561794151944598,
+      "flagged": true
+     }
+    },
+    "leave_out": {
+     "storm": "Herwart",
+     "weight": 0.7747048343297845,
+     "OR": 1.2582778537492558,
+     "ci": [
+      0.7787767173110818,
+      1.942633855802378
+     ]
+    }
+   },
+   "Q3": {
+    "per_storm": {
+     "Emma": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 0.8849203823008864,
+      "ci": [
+       0.5682549055935123,
+       1.373201624348266
+      ],
+      "n_patches": 89,
+      "px_D": 799921
+     },
+     "Eunice": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 1.226208930131108,
+      "ci": [
+       1.0097871269832237,
+       1.493011770218915
+      ],
+      "n_patches": 271,
+      "px_D": 1357423
+     },
+     "Herwart": {
+      "eligible_patches": null,
+      "entered": true,
+      "OR": 2.721411863106473,
+      "ci": [
+       2.0264990973888306,
+       3.6846552179027245
+      ],
+      "n_patches": 188,
+      "px_D": 1546707
+     }
+    },
+    "storms": [
+     "Emma",
+     "Eunice",
+     "Herwart"
+    ],
+    "OR": 1.4434966473880195,
+    "ci": [
+     1.2446932519785436,
+     1.6768395622536294
+    ],
+    "weights": {
+     "Emma": 0.121630533641383,
+     "Eunice": 0.6239675628664224,
+     "Herwart": 0.2544019034921945
+    },
+    "verdict": "inconclusive",
+    "sign_share": 0.6666666666666666,
+    "final": "mixed",
+    "kept_share": 1.010817924264115
+   }
+  },
+  "height_K2_pass_only": {}
+ }
+}

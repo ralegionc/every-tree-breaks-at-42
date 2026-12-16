@@ -1,0 +1,16 @@
+{
+ "H2": {
+  "note": "no storms entered"
+ },
+ "H1": {
+  "note": "no storms entered"
+ },
+ "SB1": {
+  "median_OR": 1.0025511011833614,
+  "ci_covers_1": 0.95,
+  "pass_": true
+ },
+ "HX": {
+  "note": "no storms entered"
+ }
+}

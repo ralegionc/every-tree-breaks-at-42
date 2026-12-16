@@ -93,7 +93,7 @@ def design(t, kind):
 
 
 # ---------------------------------------------------------------- fixed-effects logit
-def fe_logit(X, n, e, g, w=None, iters=50, tol=1e-9, cl=None):
+def fe_logit(X, n, e, g, w=None, iters=50, tol=1e-9, cl=None, init=None):
     """Binomial logit with one intercept per group g, absorbed. Returns theta, or (theta, cov) when cluster ids
     cl are given (cluster-robust sandwich on the profiled score)."""
     w = np.ones(len(n)) if w is None else w
@@ -113,7 +113,7 @@ def fe_logit(X, n, e, g, w=None, iters=50, tol=1e-9, cl=None):
     se_ = np.bincount(g, w * e, G)
     sn_ = np.bincount(g, w * n, G)
     alpha = np.log(se_ / (sn_ - se_))
-    theta = np.zeros(X.shape[1])
+    theta = np.zeros(X.shape[1]) if init is None else np.array(init, float)
     for _ in range(iters):
         xb = X @ theta
         for _ in range(8):     # inner Newton on alpha given theta
